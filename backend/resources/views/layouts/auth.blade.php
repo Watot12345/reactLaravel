@@ -11,48 +11,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-    
-    <style type="text/tailwindcss">
-        @layer components {
-            .btn-primary {
-                @apply flex w-full justify-center rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold leading-6 text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 transition-colors duration-200;
-            }
-            
-            .btn-secondary {
-                @apply flex w-full justify-center rounded-lg bg-white px-4 py-2.5 text-sm font-semibold leading-6 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 transition-colors duration-200;
-            }
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
 
-            .input-field {
-                @apply block w-full rounded-lg border-0 py-2.5 px-4 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6 transition-all duration-200;
-            }
-
-            .input-label {
-                @apply block text-sm font-medium leading-6 text-gray-900;
-            }
-
-            .error-message {
-                @apply mt-2 text-sm text-red-600;
-            }
-
-            .input-error {
-                @apply ring-red-300 focus:ring-red-500;
-            }
-        }
-    </style>
 </head>
 <body class="h-full bg-gray-50">
     <div class="flex min-h-full flex-col justify-center py-12 sm:px-6 lg:px-8">

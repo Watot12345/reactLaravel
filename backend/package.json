@@ -7,10 +7,10 @@
         "preview": "vite preview"
     },
     "devDependencies": {
-        "@tailwindcss/vite": "^4.1.4",
+        "@tailwindcss/vite": "^4.3.2",
         "axios": "^1.7.4",
         "laravel-vite-plugin": "^1.2",
-        "tailwindcss": "^4.1.4",
+        "tailwindcss": "^4.3.2",
         "vite": "^6.0"
     }
 }
